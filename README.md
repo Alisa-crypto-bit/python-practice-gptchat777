@@ -1,1 +1,3 @@
-# python-practice-gptchat777
+# Python practice
+
+Simple scripts to practice Python fundamentals.
